@@ -1,0 +1,7 @@
+data/
+*.backup.csv
+result.txt
+logo.png
+.DS_Store
+*.class
+*.zip

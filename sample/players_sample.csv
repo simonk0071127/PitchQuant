@@ -1,0 +1,481 @@
+name,club,league,position,birth_date,minutes,goals,assists,value_eur,value_date,source_url,sub_position
+Sample Player 001,Sample Club A,Sample League,MF,1997-03-15,2704,1,1,55722720,2026-06-01,,Attacking Midfield
+Sample Player 002,Sample Club B,Sample League,MF,1992-03-15,1239,0,0,4246106,2026-06-01,,Central Midfield
+Sample Player 003,Sample Club C,Sample League,MF,1998-03-15,3386,4,1,32139891,2026-06-01,,Central Midfield
+Sample Player 004,Sample Club D,Sample League,MF,1992-03-15,3143,3,0,7697799,2026-06-01,,Central Midfield
+Sample Player 005,Sample Club E,Sample League,MF,1994-03-15,1445,0,1,8677027,2026-06-01,,Defensive Midfield
+Sample Player 006,Sample Club F,Sample League,FW,1990-03-15,2926,2,1,4631660,2026-06-01,,Centre-Forward
+Sample Player 007,Sample Club G,Sample League,DF,2005-03-15,483,0,0,8346786,2026-06-01,,Left-Back
+Sample Player 008,Sample Club H,Sample League,FW,1997-03-15,3334,4,1,41612351,2026-06-01,,Right Winger
+Sample Player 009,Sample Club I,Sample League,GK,1989-03-15,966,0,0,977577,2026-06-01,,Goalkeeper
+Sample Player 010,Sample Club J,Sample League,MF,1991-03-15,2919,3,0,6470337,2026-06-01,,Defensive Midfield
+Sample Player 011,Sample Club K,Sample League,MF,2000-03-15,3040,3,0,34471495,2026-06-01,,Defensive Midfield
+Sample Player 012,Sample Club L,Sample League,FW,1993-03-15,1997,1,0,9561704,2026-06-01,,Right Winger
+Sample Player 013,Sample Club M,Sample League,GK,2000-03-15,3298,1,2,20261120,2026-06-01,,Goalkeeper
+Sample Player 014,Sample Club N,Sample League,MF,1990-03-15,1909,2,1,5077080,2026-06-01,,Central Midfield
+Sample Player 015,Sample Club O,Sample League,FW,1991-03-15,1598,1,1,9119345,2026-06-01,,Left Winger
+Sample Player 016,Sample Club P,Sample League,MF,2004-03-15,915,0,0,6113814,2026-06-01,,Defensive Midfield
+Sample Player 017,Sample Club Q,Sample League,FW,1989-03-15,1354,0,1,4989093,2026-06-01,,Centre-Forward
+Sample Player 018,Sample Club R,Sample League,MF,1990-03-15,3079,4,1,11763669,2026-06-01,,Central Midfield
+Sample Player 019,Sample Club S,Sample League,MF,1993-03-15,1078,2,0,15521811,2026-06-01,,Right Midfield
+Sample Player 020,Sample Club T,Sample League,DF,1994-03-15,929,0,0,4686547,2026-06-01,,Centre-Back
+Sample Player 021,Sample Club A,Sample League,FW,1993-03-15,2171,2,0,8506556,2026-06-01,,Left Winger
+Sample Player 022,Sample Club B,Sample League,MF,2000-03-15,2269,0,0,17947853,2026-06-01,,Central Midfield
+Sample Player 023,Sample Club C,Sample League,MF,1990-03-15,2562,0,3,7323856,2026-06-01,,Attacking Midfield
+Sample Player 024,Sample Club D,Sample League,GK,1999-03-15,362,0,0,13004479,2026-06-01,,Goalkeeper
+Sample Player 025,Sample Club E,Sample League,MF,2002-03-15,2130,0,1,24719566,2026-06-01,,Defensive Midfield
+Sample Player 026,Sample Club F,Sample League,FW,1995-03-15,2815,2,1,23048291,2026-06-01,,Centre-Forward
+Sample Player 027,Sample Club G,Sample League,FW,2007-03-15,457,0,0,5194417,2026-06-01,,Centre-Forward
+Sample Player 028,Sample Club H,Sample League,MF,2002-03-15,1272,2,2,15773827,2026-06-01,,Attacking Midfield
+Sample Player 029,Sample Club I,Sample League,MF,1992-03-15,598,0,0,5980480,2026-06-01,,Central Midfield
+Sample Player 030,Sample Club J,Sample League,FW,2006-03-15,2538,2,0,35846746,2026-06-01,,Right Winger
+Sample Player 031,Sample Club K,Sample League,DF,1995-03-15,3228,0,0,8854660,2026-06-01,,Left-Back
+Sample Player 032,Sample Club L,Sample League,MF,1996-03-15,1479,0,1,12159510,2026-06-01,,Defensive Midfield
+Sample Player 033,Sample Club M,Sample League,DF,2002-03-15,966,0,0,9063391,2026-06-01,,Centre-Back
+Sample Player 034,Sample Club N,Sample League,GK,1993-03-15,2095,0,0,8533846,2026-06-01,,Goalkeeper
+Sample Player 035,Sample Club O,Sample League,DF,1991-03-15,705,0,1,2197758,2026-06-01,,Centre-Back
+Sample Player 036,Sample Club P,Sample League,FW,1991-03-15,880,0,1,2489283,2026-06-01,,Centre-Forward
+Sample Player 037,Sample Club Q,Sample League,GK,2006-03-15,2707,2,0,15915587,2026-06-01,,Goalkeeper
+Sample Player 038,Sample Club R,Sample League,MF,2002-03-15,1125,1,1,28892367,2026-06-01,,Defensive Midfield
+Sample Player 039,Sample Club S,Sample League,MF,2005-03-15,2535,5,0,20497577,2026-06-01,,Central Midfield
+Sample Player 040,Sample Club T,Sample League,MF,2004-03-15,1678,1,0,49689274,2026-06-01,,Attacking Midfield
+Sample Player 041,Sample Club A,Sample League,MF,1989-03-15,1998,2,1,3552131,2026-06-01,,Central Midfield
+Sample Player 042,Sample Club B,Sample League,MF,2005-03-15,758,1,1,8680545,2026-06-01,,Right Midfield
+Sample Player 043,Sample Club C,Sample League,FW,2004-03-15,848,1,0,15556973,2026-06-01,,Left Winger
+Sample Player 044,Sample Club D,Sample League,FW,1991-03-15,2684,0,1,7713856,2026-06-01,,Left Winger
+Sample Player 045,Sample Club E,Sample League,DF,2003-03-15,1710,0,3,15203641,2026-06-01,,Left-Back
+Sample Player 046,Sample Club F,Sample League,DF,1999-03-15,402,0,0,13315484,2026-06-01,,Centre-Back
+Sample Player 047,Sample Club G,Sample League,FW,1990-03-15,869,1,0,6643699,2026-06-01,,Right Winger
+Sample Player 048,Sample Club H,Sample League,MF,1998-03-15,1962,3,0,10028683,2026-06-01,,Central Midfield
+Sample Player 049,Sample Club I,Sample League,FW,2003-03-15,1015,1,0,7080326,2026-06-01,,Centre-Forward
+Sample Player 050,Sample Club J,Sample League,FW,1993-03-15,1277,1,0,8187492,2026-06-01,,Left Winger
+Sample Player 051,Sample Club K,Sample League,FW,1992-03-15,2869,5,0,9325813,2026-06-01,,Centre-Forward
+Sample Player 052,Sample Club L,Sample League,DF,1992-03-15,2149,0,1,7410422,2026-06-01,,Right-Back
+Sample Player 053,Sample Club M,Sample League,GK,2000-03-15,2083,1,2,11421395,2026-06-01,,Goalkeeper
+Sample Player 054,Sample Club N,Sample League,DF,2007-03-15,2445,1,1,10350138,2026-06-01,,Centre-Back
+Sample Player 055,Sample Club O,Sample League,MF,1994-03-15,2556,0,2,6520832,2026-06-01,,Defensive Midfield
+Sample Player 056,Sample Club P,Sample League,MF,1989-03-15,562,0,0,2305988,2026-06-01,,Attacking Midfield
+Sample Player 057,Sample Club Q,Sample League,GK,2005-03-15,2256,0,0,13564477,2026-06-01,,Goalkeeper
+Sample Player 058,Sample Club R,Sample League,DF,2002-03-15,3023,0,1,16301710,2026-06-01,,Centre-Back
+Sample Player 059,Sample Club S,Sample League,MF,2005-03-15,1744,3,0,32725930,2026-06-01,,Attacking Midfield
+Sample Player 060,Sample Club T,Sample League,DF,1990-03-15,1479,0,1,5083936,2026-06-01,,Left-Back
+Sample Player 061,Sample Club A,Sample League,FW,2000-03-15,2918,3,1,25864750,2026-06-01,,Right Winger
+Sample Player 062,Sample Club B,Sample League,MF,1993-03-15,2400,2,0,12277687,2026-06-01,,Attacking Midfield
+Sample Player 063,Sample Club C,Sample League,DF,1998-03-15,1392,0,0,36037878,2026-06-01,,Right Midfield
+Sample Player 064,Sample Club D,Sample League,FW,1991-03-15,1469,0,1,3249102,2026-06-01,,Centre-Forward
+Sample Player 065,Sample Club E,Sample League,GK,2003-03-15,1270,0,0,17677175,2026-06-01,,Goalkeeper
+Sample Player 066,Sample Club F,Sample League,FW,2004-03-15,1768,2,0,10864410,2026-06-01,,Centre-Forward
+Sample Player 067,Sample Club G,Sample League,DF,1992-03-15,2688,0,2,6906070,2026-06-01,,Left-Back
+Sample Player 068,Sample Club H,Sample League,MF,2001-03-15,2294,2,1,21584869,2026-06-01,,Defensive Midfield
+Sample Player 069,Sample Club I,Sample League,DF,2001-03-15,1196,0,0,14185792,2026-06-01,,Right Midfield
+Sample Player 070,Sample Club J,Sample League,DF,2000-03-15,2499,0,0,21589191,2026-06-01,,Right-Back
+Sample Player 071,Sample Club K,Sample League,MF,1993-03-15,3161,4,0,8336048,2026-06-01,,Central Midfield
+Sample Player 072,Sample Club L,Sample League,MF,2000-03-15,1668,1,0,14587149,2026-06-01,,Defensive Midfield
+Sample Player 073,Sample Club M,Sample League,DF,2003-03-15,379,0,0,8369005,2026-06-01,,Right Midfield
+Sample Player 074,Sample Club N,Sample League,GK,2004-03-15,805,0,1,5913451,2026-06-01,,Goalkeeper
+Sample Player 075,Sample Club O,Sample League,DF,1999-03-15,2832,0,3,21627766,2026-06-01,,Centre-Back
+Sample Player 076,Sample Club P,Sample League,MF,1990-03-15,962,2,0,5396457,2026-06-01,,Attacking Midfield
+Sample Player 077,Sample Club Q,Sample League,FW,1990-03-15,3368,5,1,6418083,2026-06-01,,Centre-Forward
+Sample Player 078,Sample Club R,Sample League,MF,1996-03-15,1605,2,0,20939422,2026-06-01,,Attacking Midfield
+Sample Player 079,Sample Club S,Sample League,DF,1989-03-15,1687,1,2,3365416,2026-06-01,,Centre-Back
+Sample Player 080,Sample Club T,Sample League,GK,1990-03-15,1060,0,1,1257879,2026-06-01,,Goalkeeper
+Sample Player 081,Sample Club A,Sample League,DF,1993-03-15,1132,0,0,8123893,2026-06-01,,Right-Back
+Sample Player 082,Sample Club B,Sample League,DF,2001-03-15,409,0,0,15077563,2026-06-01,,Centre-Back
+Sample Player 083,Sample Club C,Sample League,DF,1992-03-15,2185,0,1,15024489,2026-06-01,,Right-Back
+Sample Player 084,Sample Club D,Sample League,DF,1990-03-15,2270,1,2,4185492,2026-06-01,,Right-Back
+Sample Player 085,Sample Club E,Sample League,FW,2003-03-15,934,1,0,7477498,2026-06-01,,Centre-Forward
+Sample Player 086,Sample Club F,Sample League,DF,1996-03-15,1247,0,0,8203865,2026-06-01,,Centre-Back
+Sample Player 087,Sample Club G,Sample League,DF,1992-03-15,1743,0,2,3904630,2026-06-01,,Centre-Back
+Sample Player 088,Sample Club H,Sample League,MF,2000-03-15,687,1,1,23504432,2026-06-01,,Defensive Midfield
+Sample Player 089,Sample Club I,Sample League,FW,2007-03-15,317,0,0,7112228,2026-06-01,,Centre-Forward
+Sample Player 090,Sample Club J,Sample League,GK,2002-03-15,2819,0,2,16562652,2026-06-01,,Goalkeeper
+Sample Player 091,Sample Club K,Sample League,DF,2004-03-15,553,0,1,8613692,2026-06-01,,Centre-Back
+Sample Player 092,Sample Club L,Sample League,DF,1994-03-15,2631,1,1,6191412,2026-06-01,,Left-Back
+Sample Player 093,Sample Club M,Sample League,MF,1997-03-15,2219,1,1,15694441,2026-06-01,,Defensive Midfield
+Sample Player 094,Sample Club N,Sample League,DF,1994-03-15,1979,1,0,17026390,2026-06-01,,Centre-Back
+Sample Player 095,Sample Club O,Sample League,FW,2000-03-15,1073,0,2,37263921,2026-06-01,,Left Winger
+Sample Player 096,Sample Club P,Sample League,DF,1998-03-15,3156,0,0,15294381,2026-06-01,,Centre-Back
+Sample Player 097,Sample Club Q,Sample League,MF,1998-03-15,1656,0,0,55214532,2026-06-01,,Attacking Midfield
+Sample Player 098,Sample Club R,Sample League,MF,1999-03-15,2805,2,1,13107488,2026-06-01,,Defensive Midfield
+Sample Player 099,Sample Club S,Sample League,MF,1998-03-15,812,0,0,10186883,2026-06-01,,Central Midfield
+Sample Player 100,Sample Club T,Sample League,DF,1996-03-15,1740,0,1,8239436,2026-06-01,,Centre-Back
+Sample Player 101,Sample Club A,Sample League,DF,1993-03-15,1093,0,1,6027196,2026-06-01,,Right-Back
+Sample Player 102,Sample Club B,Sample League,FW,2006-03-15,2581,1,1,20361363,2026-06-01,,Right Winger
+Sample Player 103,Sample Club C,Sample League,DF,1992-03-15,1773,0,2,5110410,2026-06-01,,Left-Back
+Sample Player 104,Sample Club D,Sample League,DF,1992-03-15,1327,1,1,2690106,2026-06-01,,Centre-Back
+Sample Player 105,Sample Club E,Sample League,MF,1992-03-15,2048,3,1,9992117,2026-06-01,,Central Midfield
+Sample Player 106,Sample Club F,Sample League,FW,1998-03-15,1124,0,2,22872189,2026-06-01,,Second Striker
+Sample Player 107,Sample Club G,Sample League,DF,2003-03-15,2645,0,1,21097198,2026-06-01,,Centre-Back
+Sample Player 108,Sample Club H,Sample League,DF,1992-03-15,2637,1,1,4024807,2026-06-01,,Centre-Back
+Sample Player 109,Sample Club I,Sample League,DF,1998-03-15,2658,0,0,17490273,2026-06-01,,Centre-Back
+Sample Player 110,Sample Club J,Sample League,DF,1989-03-15,2461,1,1,3989557,2026-06-01,,Centre-Back
+Sample Player 111,Sample Club K,Sample League,MF,1995-03-15,1379,1,0,7410423,2026-06-01,,Defensive Midfield
+Sample Player 112,Sample Club L,Sample League,GK,2002-03-15,927,0,0,8344974,2026-06-01,,Goalkeeper
+Sample Player 113,Sample Club M,Sample League,DF,2007-03-15,3370,1,1,14459502,2026-06-01,,Left-Back
+Sample Player 114,Sample Club N,Sample League,DF,1990-03-15,313,0,0,1690151,2026-06-01,,Centre-Back
+Sample Player 115,Sample Club O,Sample League,DF,1997-03-15,518,0,1,13084081,2026-06-01,,Centre-Back
+Sample Player 116,Sample Club P,Sample League,MF,1996-03-15,1059,3,0,9737797,2026-06-01,,Defensive Midfield
+Sample Player 117,Sample Club Q,Sample League,DF,2005-03-15,691,0,0,9840084,2026-06-01,,Centre-Back
+Sample Player 118,Sample Club R,Sample League,FW,1998-03-15,1332,0,1,27777470,2026-06-01,,Right Winger
+Sample Player 119,Sample Club S,Sample League,MF,1989-03-15,1106,2,0,2426610,2026-06-01,,Defensive Midfield
+Sample Player 120,Sample Club T,Sample League,GK,2002-03-15,507,0,0,7328583,2026-06-01,,Goalkeeper
+Sample Player 121,Sample Club A,Sample League,MF,1995-03-15,848,0,2,24122621,2026-06-01,,Central Midfield
+Sample Player 122,Sample Club B,Sample League,DF,2001-03-15,1865,0,0,8743562,2026-06-01,,Centre-Back
+Sample Player 123,Sample Club C,Sample League,MF,1996-03-15,2993,2,2,17847684,2026-06-01,,Central Midfield
+Sample Player 124,Sample Club D,Sample League,FW,1994-03-15,468,0,0,9869091,2026-06-01,,Centre-Forward
+Sample Player 125,Sample Club E,Sample League,FW,2003-03-15,687,0,0,19574512,2026-06-01,,Centre-Forward
+Sample Player 126,Sample Club F,Sample League,MF,1991-03-15,2085,0,1,5741928,2026-06-01,,Attacking Midfield
+Sample Player 127,Sample Club G,Sample League,DF,1998-03-15,3322,1,1,24310423,2026-06-01,,Centre-Back
+Sample Player 128,Sample Club H,Sample League,DF,1993-03-15,1974,0,0,5576121,2026-06-01,,Centre-Back
+Sample Player 129,Sample Club I,Sample League,MF,1998-03-15,3110,4,1,53146056,2026-06-01,,Defensive Midfield
+Sample Player 130,Sample Club J,Sample League,DF,2003-03-15,3170,0,2,28777884,2026-06-01,,Left-Back
+Sample Player 131,Sample Club K,Sample League,GK,1999-03-15,2231,0,4,22201678,2026-06-01,,Goalkeeper
+Sample Player 132,Sample Club L,Sample League,FW,1996-03-15,2994,3,1,36415703,2026-06-01,,Left Winger
+Sample Player 133,Sample Club M,Sample League,DF,1990-03-15,3159,0,0,5185451,2026-06-01,,Right-Back
+Sample Player 134,Sample Club N,Sample League,DF,1991-03-15,2108,0,0,3382789,2026-06-01,,Centre-Back
+Sample Player 135,Sample Club O,Sample League,MF,1993-03-15,1537,2,1,7059708,2026-06-01,,Defensive Midfield
+Sample Player 136,Sample Club P,Sample League,DF,2002-03-15,3019,1,0,8669806,2026-06-01,,Centre-Back
+Sample Player 137,Sample Club Q,Sample League,GK,2000-03-15,3272,0,0,13891637,2026-06-01,,Goalkeeper
+Sample Player 138,Sample Club R,Sample League,GK,1997-03-15,2136,0,0,9532005,2026-06-01,,Goalkeeper
+Sample Player 139,Sample Club S,Sample League,FW,1999-03-15,727,0,0,15334428,2026-06-01,,Centre-Forward
+Sample Player 140,Sample Club T,Sample League,FW,1992-03-15,1883,0,1,17687707,2026-06-01,,Right Winger
+Sample Player 141,Sample Club A,Sample League,DF,1998-03-15,2531,0,0,20936888,2026-06-01,,Right Midfield
+Sample Player 142,Sample Club B,Sample League,DF,1997-03-15,2528,0,1,10725741,2026-06-01,,Left-Back
+Sample Player 143,Sample Club C,Sample League,DF,1991-03-15,1280,0,0,5779916,2026-06-01,,Right-Back
+Sample Player 144,Sample Club D,Sample League,FW,2006-03-15,3383,1,1,31144608,2026-06-01,,Left Winger
+Sample Player 145,Sample Club E,Sample League,DF,1995-03-15,1244,0,2,5877829,2026-06-01,,Centre-Back
+Sample Player 146,Sample Club F,Sample League,GK,2006-03-15,3278,0,2,20682461,2026-06-01,,Goalkeeper
+Sample Player 147,Sample Club G,Sample League,DF,1989-03-15,556,0,0,1441171,2026-06-01,,Right-Back
+Sample Player 148,Sample Club H,Sample League,DF,2007-03-15,1220,0,1,6389477,2026-06-01,,Centre-Back
+Sample Player 149,Sample Club I,Sample League,MF,2007-03-15,1725,1,1,16115875,2026-06-01,,Right Midfield
+Sample Player 150,Sample Club J,Sample League,MF,1999-03-15,477,0,0,15931973,2026-06-01,,Attacking Midfield
+Sample Player 151,Sample Club K,Sample League,DF,2000-03-15,2246,1,0,21385113,2026-06-01,,Left-Back
+Sample Player 152,Sample Club L,Sample League,FW,2000-03-15,1887,2,0,32219544,2026-06-01,,Centre-Forward
+Sample Player 153,Sample Club M,Sample League,FW,1997-03-15,465,0,0,7307142,2026-06-01,,Centre-Forward
+Sample Player 154,Sample Club N,Sample League,MF,1998-03-15,1348,1,1,23557294,2026-06-01,,Right Midfield
+Sample Player 155,Sample Club O,Sample League,FW,2007-03-15,3286,1,1,91241853,2026-06-01,,Right Winger
+Sample Player 156,Sample Club P,Sample League,MF,1992-03-15,569,1,2,6433362,2026-06-01,,Central Midfield
+Sample Player 157,Sample Club Q,Sample League,FW,1999-03-15,687,0,0,20944454,2026-06-01,,Right Winger
+Sample Player 158,Sample Club R,Sample League,MF,1997-03-15,2782,1,2,25644899,2026-06-01,,Left Midfield
+Sample Player 159,Sample Club S,Sample League,FW,1992-03-15,1111,1,1,6741915,2026-06-01,,Right Winger
+Sample Player 160,Sample Club T,Sample League,GK,2007-03-15,1208,2,0,9501091,2026-06-01,,Goalkeeper
+Sample Player 161,Sample Club A,Sample League,DF,2001-03-15,2667,0,4,44131792,2026-06-01,,Right Midfield
+Sample Player 162,Sample Club B,Sample League,DF,2001-03-15,2555,0,0,25355857,2026-06-01,,Centre-Back
+Sample Player 163,Sample Club C,Sample League,MF,1992-03-15,3238,3,0,11604399,2026-06-01,,Central Midfield
+Sample Player 164,Sample Club D,Sample League,FW,2003-03-15,327,1,0,20680121,2026-06-01,,Left Winger
+Sample Player 165,Sample Club E,Sample League,GK,2000-03-15,455,0,0,7498097,2026-06-01,,Goalkeeper
+Sample Player 166,Sample Club F,Sample League,MF,1997-03-15,1033,1,0,19967418,2026-06-01,,Defensive Midfield
+Sample Player 167,Sample Club G,Sample League,FW,1998-03-15,1571,3,0,50627279,2026-06-01,,Left Winger
+Sample Player 168,Sample Club H,Sample League,MF,1999-03-15,352,0,0,19193924,2026-06-01,,Right Midfield
+Sample Player 169,Sample Club I,Sample League,MF,2000-03-15,3367,3,1,24990274,2026-06-01,,Central Midfield
+Sample Player 170,Sample Club J,Sample League,DF,1990-03-15,760,0,0,1547369,2026-06-01,,Centre-Back
+Sample Player 171,Sample Club K,Sample League,FW,1991-03-15,2219,2,0,9279619,2026-06-01,,Right Winger
+Sample Player 172,Sample Club L,Sample League,FW,2007-03-15,3292,4,1,33935649,2026-06-01,,Left Winger
+Sample Player 173,Sample Club M,Sample League,MF,1994-03-15,489,1,0,8820471,2026-06-01,,Defensive Midfield
+Sample Player 174,Sample Club N,Sample League,MF,2002-03-15,2353,2,0,13449308,2026-06-01,,Defensive Midfield
+Sample Player 175,Sample Club O,Sample League,MF,2000-03-15,1428,0,0,51264428,2026-06-01,,Attacking Midfield
+Sample Player 176,Sample Club P,Sample League,FW,2007-03-15,477,1,0,8506901,2026-06-01,,Centre-Forward
+Sample Player 177,Sample Club Q,Sample League,DF,2001-03-15,1944,1,1,21754272,2026-06-01,,Centre-Back
+Sample Player 178,Sample Club R,Sample League,DF,2007-03-15,1724,0,0,3667333,2026-06-01,,Left-Back
+Sample Player 179,Sample Club S,Sample League,DF,2002-03-15,528,0,1,19290656,2026-06-01,,Centre-Back
+Sample Player 180,Sample Club T,Sample League,MF,2003-03-15,3064,0,1,33654901,2026-06-01,,Defensive Midfield
+Sample Player 181,Sample Club A,Sample League,DF,2001-03-15,2511,1,1,26639094,2026-06-01,,Centre-Back
+Sample Player 182,Sample Club B,Sample League,DF,1998-03-15,2847,1,0,10689707,2026-06-01,,Centre-Back
+Sample Player 183,Sample Club C,Sample League,FW,2003-03-15,3002,3,1,19770851,2026-06-01,,Centre-Forward
+Sample Player 184,Sample Club D,Sample League,DF,1992-03-15,368,0,0,2213138,2026-06-01,,Centre-Back
+Sample Player 185,Sample Club E,Sample League,DF,1999-03-15,2386,0,0,22514837,2026-06-01,,Left-Back
+Sample Player 186,Sample Club F,Sample League,MF,1997-03-15,579,0,0,8893885,2026-06-01,,Defensive Midfield
+Sample Player 187,Sample Club G,Sample League,FW,1992-03-15,2903,1,3,14461404,2026-06-01,,Centre-Forward
+Sample Player 188,Sample Club H,Sample League,DF,2002-03-15,1903,0,0,12320890,2026-06-01,,Left-Back
+Sample Player 189,Sample Club I,Sample League,MF,1989-03-15,1606,4,0,2219727,2026-06-01,,Central Midfield
+Sample Player 190,Sample Club J,Sample League,DF,1992-03-15,566,0,1,5859685,2026-06-01,,Right Midfield
+Sample Player 191,Sample Club K,Sample League,DF,2000-03-15,1867,0,0,12779351,2026-06-01,,Centre-Back
+Sample Player 192,Sample Club L,Sample League,FW,2000-03-15,1009,1,2,20448223,2026-06-01,,Right Winger
+Sample Player 193,Sample Club M,Sample League,DF,1993-03-15,621,0,0,3498283,2026-06-01,,Centre-Back
+Sample Player 194,Sample Club N,Sample League,MF,2007-03-15,2534,0,1,20284992,2026-06-01,,Right Midfield
+Sample Player 195,Sample Club O,Sample League,FW,1994-03-15,887,0,0,7626709,2026-06-01,,Right Winger
+Sample Player 196,Sample Club P,Sample League,GK,1994-03-15,1095,0,0,5143212,2026-06-01,,Goalkeeper
+Sample Player 197,Sample Club Q,Sample League,MF,2006-03-15,3369,1,1,65780158,2026-06-01,,Attacking Midfield
+Sample Player 198,Sample Club R,Sample League,DF,1999-03-15,3275,2,0,22996883,2026-06-01,,Centre-Back
+Sample Player 199,Sample Club S,Sample League,DF,2005-03-15,1606,1,0,30024029,2026-06-01,,Centre-Back
+Sample Player 200,Sample Club T,Sample League,MF,2002-03-15,2547,0,0,16667627,2026-06-01,,Central Midfield
+Sample Player 201,Sample Club A,Sample League,DF,1990-03-15,3379,1,0,8092602,2026-06-01,,Right-Back
+Sample Player 202,Sample Club B,Sample League,FW,2000-03-15,1381,0,1,46432933,2026-06-01,,Centre-Forward
+Sample Player 203,Sample Club C,Sample League,DF,2007-03-15,726,1,1,5308381,2026-06-01,,Centre-Back
+Sample Player 204,Sample Club D,Sample League,MF,1998-03-15,506,0,0,10880583,2026-06-01,,Attacking Midfield
+Sample Player 205,Sample Club E,Sample League,MF,1991-03-15,3294,3,0,5239674,2026-06-01,,Defensive Midfield
+Sample Player 206,Sample Club F,Sample League,DF,1998-03-15,1586,0,0,9301460,2026-06-01,,Centre-Back
+Sample Player 207,Sample Club G,Sample League,GK,1996-03-15,2804,0,1,19534085,2026-06-01,,Goalkeeper
+Sample Player 208,Sample Club H,Sample League,DF,1999-03-15,2854,0,0,20169403,2026-06-01,,Right-Back
+Sample Player 209,Sample Club I,Sample League,DF,2003-03-15,2960,2,2,40861473,2026-06-01,,Left-Back
+Sample Player 210,Sample Club J,Sample League,DF,1993-03-15,2878,0,0,10623625,2026-06-01,,Right-Back
+Sample Player 211,Sample Club K,Sample League,MF,1996-03-15,3219,4,0,16599855,2026-06-01,,Right Midfield
+Sample Player 212,Sample Club L,Sample League,DF,2000-03-15,1278,0,1,24095746,2026-06-01,,Centre-Back
+Sample Player 213,Sample Club M,Sample League,FW,2006-03-15,2249,1,2,12824441,2026-06-01,,Centre-Forward
+Sample Player 214,Sample Club N,Sample League,DF,1999-03-15,1326,0,0,16135429,2026-06-01,,Centre-Back
+Sample Player 215,Sample Club O,Sample League,DF,2002-03-15,1330,0,0,7316354,2026-06-01,,Centre-Back
+Sample Player 216,Sample Club P,Sample League,DF,1993-03-15,1890,0,2,10498494,2026-06-01,,Right-Back
+Sample Player 217,Sample Club Q,Sample League,MF,1991-03-15,787,1,0,3007616,2026-06-01,,Attacking Midfield
+Sample Player 218,Sample Club R,Sample League,DF,2001-03-15,2336,1,0,18146385,2026-06-01,,Centre-Back
+Sample Player 219,Sample Club S,Sample League,FW,1992-03-15,899,0,0,6899759,2026-06-01,,Left Winger
+Sample Player 220,Sample Club T,Sample League,MF,2002-03-15,2330,2,2,15874318,2026-06-01,,Central Midfield
+Sample Player 221,Sample Club A,Sample League,FW,1993-03-15,1144,0,0,7847992,2026-06-01,,Centre-Forward
+Sample Player 222,Sample Club B,Sample League,DF,1997-03-15,1427,1,0,7614953,2026-06-01,,Centre-Back
+Sample Player 223,Sample Club C,Sample League,DF,1989-03-15,3328,0,1,3305941,2026-06-01,,Centre-Back
+Sample Player 224,Sample Club D,Sample League,FW,1991-03-15,877,0,0,3373563,2026-06-01,,Centre-Forward
+Sample Player 225,Sample Club E,Sample League,MF,2000-03-15,2655,1,0,41324534,2026-06-01,,Attacking Midfield
+Sample Player 226,Sample Club F,Sample League,MF,1994-03-15,1692,1,0,9693954,2026-06-01,,Central Midfield
+Sample Player 227,Sample Club G,Sample League,FW,1998-03-15,446,0,0,17550067,2026-06-01,,Left Winger
+Sample Player 228,Sample Club H,Sample League,FW,1993-03-15,2483,0,1,14725377,2026-06-01,,Left Winger
+Sample Player 229,Sample Club I,Sample League,FW,2003-03-15,587,0,0,30149913,2026-06-01,,Right Winger
+Sample Player 230,Sample Club J,Sample League,MF,2004-03-15,1840,1,0,16131631,2026-06-01,,Central Midfield
+Sample Player 231,Sample Club K,Sample League,DF,1990-03-15,1069,0,0,2052070,2026-06-01,,Centre-Back
+Sample Player 232,Sample Club L,Sample League,MF,2002-03-15,1044,0,0,19602994,2026-06-01,,Central Midfield
+Sample Player 233,Sample Club M,Sample League,FW,1992-03-15,1632,1,0,10580352,2026-06-01,,Centre-Forward
+Sample Player 234,Sample Club N,Sample League,GK,1994-03-15,2352,0,0,15818612,2026-06-01,,Goalkeeper
+Sample Player 235,Sample Club O,Sample League,DF,2002-03-15,582,1,0,12343953,2026-06-01,,Left-Back
+Sample Player 236,Sample Club P,Sample League,FW,1991-03-15,2865,1,1,3089309,2026-06-01,,Centre-Forward
+Sample Player 237,Sample Club Q,Sample League,GK,2004-03-15,930,0,0,14614975,2026-06-01,,Goalkeeper
+Sample Player 238,Sample Club R,Sample League,FW,2004-03-15,1447,2,2,11863227,2026-06-01,,Centre-Forward
+Sample Player 239,Sample Club S,Sample League,FW,1992-03-15,1376,0,1,3028661,2026-06-01,,Centre-Forward
+Sample Player 240,Sample Club T,Sample League,MF,2005-03-15,3149,1,0,14265383,2026-06-01,,Central Midfield
+Sample Player 241,Sample Club A,Sample League,FW,1993-03-15,1719,1,0,20358969,2026-06-01,,Left Winger
+Sample Player 242,Sample Club B,Sample League,GK,2007-03-15,2887,0,1,10933563,2026-06-01,,Goalkeeper
+Sample Player 243,Sample Club C,Sample League,DF,2006-03-15,1046,0,0,9764925,2026-06-01,,Centre-Back
+Sample Player 244,Sample Club D,Sample League,FW,1998-03-15,2448,1,0,42846480,2026-06-01,,Right Winger
+Sample Player 245,Sample Club E,Sample League,DF,1992-03-15,3229,0,1,14041720,2026-06-01,,Left-Back
+Sample Player 246,Sample Club F,Sample League,FW,2007-03-15,3322,3,0,25909168,2026-06-01,,Centre-Forward
+Sample Player 247,Sample Club G,Sample League,DF,2005-03-15,2713,0,1,12705627,2026-06-01,,Left-Back
+Sample Player 248,Sample Club H,Sample League,FW,1994-03-15,2582,1,1,9414377,2026-06-01,,Centre-Forward
+Sample Player 249,Sample Club I,Sample League,MF,1992-03-15,3079,3,1,15262887,2026-06-01,,Central Midfield
+Sample Player 250,Sample Club J,Sample League,DF,2003-03-15,3296,0,2,22713998,2026-06-01,,Right Midfield
+Sample Player 251,Sample Club K,Sample League,DF,2007-03-15,2864,1,3,12035728,2026-06-01,,Left-Back
+Sample Player 252,Sample Club L,Sample League,FW,2001-03-15,1571,0,0,46181654,2026-06-01,,Right Winger
+Sample Player 253,Sample Club M,Sample League,DF,1999-03-15,2673,0,1,28679189,2026-06-01,,Centre-Back
+Sample Player 254,Sample Club N,Sample League,MF,1994-03-15,2149,1,1,13675691,2026-06-01,,Central Midfield
+Sample Player 255,Sample Club O,Sample League,MF,2002-03-15,3282,2,3,26157448,2026-06-01,,Defensive Midfield
+Sample Player 256,Sample Club P,Sample League,MF,1994-03-15,2288,2,2,30817376,2026-06-01,,Left Midfield
+Sample Player 257,Sample Club Q,Sample League,FW,2005-03-15,2685,2,1,45957548,2026-06-01,,Left Winger
+Sample Player 258,Sample Club R,Sample League,DF,1991-03-15,2939,0,1,4993816,2026-06-01,,Centre-Back
+Sample Player 259,Sample Club S,Sample League,MF,1996-03-15,3028,3,1,37857630,2026-06-01,,Attacking Midfield
+Sample Player 260,Sample Club T,Sample League,MF,2004-03-15,695,0,0,11008621,2026-06-01,,Left Midfield
+Sample Player 261,Sample Club A,Sample League,MF,2007-03-15,751,1,0,9650130,2026-06-01,,Central Midfield
+Sample Player 262,Sample Club B,Sample League,FW,1991-03-15,2997,2,0,5180434,2026-06-01,,Centre-Forward
+Sample Player 263,Sample Club C,Sample League,DF,1993-03-15,1479,0,0,3862979,2026-06-01,,Centre-Back
+Sample Player 264,Sample Club D,Sample League,MF,2000-03-15,3045,4,2,32595809,2026-06-01,,Right Midfield
+Sample Player 265,Sample Club E,Sample League,MF,2005-03-15,2876,0,0,29783918,2026-06-01,,Central Midfield
+Sample Player 266,Sample Club F,Sample League,DF,1995-03-15,374,0,0,8524817,2026-06-01,,Right-Back
+Sample Player 267,Sample Club G,Sample League,MF,2003-03-15,982,1,0,28554894,2026-06-01,,Central Midfield
+Sample Player 268,Sample Club H,Sample League,MF,1999-03-15,2559,3,0,16790086,2026-06-01,,Left Midfield
+Sample Player 269,Sample Club I,Sample League,DF,1999-03-15,2266,1,1,13168352,2026-06-01,,Right-Back
+Sample Player 270,Sample Club J,Sample League,MF,2005-03-15,2836,2,1,18884521,2026-06-01,,Central Midfield
+Sample Player 271,Sample Club K,Sample League,DF,1995-03-15,1113,0,0,7888606,2026-06-01,,Centre-Back
+Sample Player 272,Sample Club L,Sample League,FW,1996-03-15,1880,0,0,20993967,2026-06-01,,Right Winger
+Sample Player 273,Sample Club M,Sample League,MF,1989-03-15,2895,3,0,5814357,2026-06-01,,Defensive Midfield
+Sample Player 274,Sample Club N,Sample League,FW,2003-03-15,2736,1,0,70375696,2026-06-01,,Left Winger
+Sample Player 275,Sample Club O,Sample League,MF,1994-03-15,2969,1,0,17443939,2026-06-01,,Central Midfield
+Sample Player 276,Sample Club P,Sample League,GK,2004-03-15,2675,0,2,33327468,2026-06-01,,Goalkeeper
+Sample Player 277,Sample Club Q,Sample League,MF,2002-03-15,1136,0,0,19900062,2026-06-01,,Defensive Midfield
+Sample Player 278,Sample Club R,Sample League,MF,1994-03-15,1449,1,0,9818002,2026-06-01,,Attacking Midfield
+Sample Player 279,Sample Club S,Sample League,FW,2001-03-15,3117,5,2,36520081,2026-06-01,,Left Winger
+Sample Player 280,Sample Club T,Sample League,GK,1994-03-15,2713,0,2,10428199,2026-06-01,,Goalkeeper
+Sample Player 281,Sample Club A,Sample League,MF,2006-03-15,1862,3,0,9243025,2026-06-01,,Central Midfield
+Sample Player 282,Sample Club B,Sample League,MF,2003-03-15,2092,2,0,63750113,2026-06-01,,Attacking Midfield
+Sample Player 283,Sample Club C,Sample League,MF,1998-03-15,970,0,0,16206812,2026-06-01,,Attacking Midfield
+Sample Player 284,Sample Club D,Sample League,FW,1997-03-15,2624,1,1,18377232,2026-06-01,,Centre-Forward
+Sample Player 285,Sample Club E,Sample League,MF,2005-03-15,765,1,0,12373055,2026-06-01,,Central Midfield
+Sample Player 286,Sample Club F,Sample League,MF,2002-03-15,2085,1,0,14181213,2026-06-01,,Central Midfield
+Sample Player 287,Sample Club G,Sample League,FW,1998-03-15,2582,2,4,33530543,2026-06-01,,Centre-Forward
+Sample Player 288,Sample Club H,Sample League,DF,2003-03-15,2780,0,0,37786054,2026-06-01,,Right Midfield
+Sample Player 289,Sample Club I,Sample League,MF,1997-03-15,3277,4,0,19435559,2026-06-01,,Defensive Midfield
+Sample Player 290,Sample Club J,Sample League,MF,1996-03-15,3113,2,2,53915841,2026-06-01,,Attacking Midfield
+Sample Player 291,Sample Club K,Sample League,MF,1991-03-15,2905,2,2,16110372,2026-06-01,,Attacking Midfield
+Sample Player 292,Sample Club L,Sample League,DF,1993-03-15,911,0,0,10412787,2026-06-01,,Centre-Back
+Sample Player 293,Sample Club M,Sample League,GK,2006-03-15,2699,0,1,13783041,2026-06-01,,Goalkeeper
+Sample Player 294,Sample Club N,Sample League,DF,2007-03-15,3382,1,2,11294254,2026-06-01,,Right-Back
+Sample Player 295,Sample Club O,Sample League,FW,1994-03-15,1513,0,2,20198969,2026-06-01,,Centre-Forward
+Sample Player 296,Sample Club P,Sample League,MF,1996-03-15,1794,1,0,16179505,2026-06-01,,Attacking Midfield
+Sample Player 297,Sample Club Q,Sample League,DF,2001-03-15,325,0,0,12153380,2026-06-01,,Right Midfield
+Sample Player 298,Sample Club R,Sample League,MF,2004-03-15,2370,5,1,13768756,2026-06-01,,Defensive Midfield
+Sample Player 299,Sample Club S,Sample League,MF,2000-03-15,1194,1,0,28530899,2026-06-01,,Attacking Midfield
+Sample Player 300,Sample Club T,Sample League,DF,1999-03-15,504,0,0,13637921,2026-06-01,,Right-Back
+Sample Player 301,Sample Club A,Sample League,GK,1996-03-15,2954,1,1,12445832,2026-06-01,,Goalkeeper
+Sample Player 302,Sample Club B,Sample League,MF,2000-03-15,2513,0,0,33931674,2026-06-01,,Attacking Midfield
+Sample Player 303,Sample Club C,Sample League,MF,2003-03-15,328,0,0,23230326,2026-06-01,,Defensive Midfield
+Sample Player 304,Sample Club D,Sample League,DF,1992-03-15,596,0,0,4750072,2026-06-01,,Right-Back
+Sample Player 305,Sample Club E,Sample League,MF,1995-03-15,3284,3,1,35055245,2026-06-01,,Defensive Midfield
+Sample Player 306,Sample Club F,Sample League,GK,2000-03-15,1203,0,0,12153920,2026-06-01,,Goalkeeper
+Sample Player 307,Sample Club G,Sample League,DF,1992-03-15,2592,0,1,11237911,2026-06-01,,Centre-Back
+Sample Player 308,Sample Club H,Sample League,FW,1997-03-15,2316,2,0,11527400,2026-06-01,,Centre-Forward
+Sample Player 309,Sample Club I,Sample League,DF,1995-03-15,3151,1,0,13240459,2026-06-01,,Centre-Back
+Sample Player 310,Sample Club J,Sample League,MF,1998-03-15,3345,5,0,21932747,2026-06-01,,Defensive Midfield
+Sample Player 311,Sample Club K,Sample League,GK,1995-03-15,2518,0,3,21381062,2026-06-01,,Goalkeeper
+Sample Player 312,Sample Club L,Sample League,MF,1999-03-15,3080,0,0,32412091,2026-06-01,,Left Midfield
+Sample Player 313,Sample Club M,Sample League,DF,2004-03-15,3007,0,0,19564637,2026-06-01,,Centre-Back
+Sample Player 314,Sample Club N,Sample League,DF,1996-03-15,3299,1,0,16064388,2026-06-01,,Centre-Back
+Sample Player 315,Sample Club O,Sample League,FW,1989-03-15,516,0,0,3070370,2026-06-01,,Centre-Forward
+Sample Player 316,Sample Club P,Sample League,DF,1991-03-15,361,0,0,3066912,2026-06-01,,Centre-Back
+Sample Player 317,Sample Club Q,Sample League,MF,1999-03-15,903,0,2,29622255,2026-06-01,,Attacking Midfield
+Sample Player 318,Sample Club R,Sample League,FW,2004-03-15,1216,1,0,11049566,2026-06-01,,Second Striker
+Sample Player 319,Sample Club S,Sample League,DF,1991-03-15,2676,2,0,8268787,2026-06-01,,Centre-Back
+Sample Player 320,Sample Club T,Sample League,FW,1994-03-15,922,2,1,14827478,2026-06-01,,Right Winger
+Sample Player 321,Sample Club A,Sample League,FW,2003-03-15,2939,1,0,15856032,2026-06-01,,Centre-Forward
+Sample Player 322,Sample Club B,Sample League,FW,1996-03-15,3011,2,0,37669764,2026-06-01,,Right Winger
+Sample Player 323,Sample Club C,Sample League,DF,2000-03-15,1898,0,1,16724896,2026-06-01,,Centre-Back
+Sample Player 324,Sample Club D,Sample League,MF,1989-03-15,1568,1,2,4549001,2026-06-01,,Defensive Midfield
+Sample Player 325,Sample Club E,Sample League,MF,2005-03-15,795,0,0,14663321,2026-06-01,,Attacking Midfield
+Sample Player 326,Sample Club F,Sample League,FW,1990-03-15,2881,3,3,9459642,2026-06-01,,Left Winger
+Sample Player 327,Sample Club G,Sample League,DF,1999-03-15,3061,0,2,28648619,2026-06-01,,Right-Back
+Sample Player 328,Sample Club H,Sample League,MF,1998-03-15,393,1,0,8778326,2026-06-01,,Defensive Midfield
+Sample Player 329,Sample Club I,Sample League,MF,1995-03-15,2800,2,0,17176930,2026-06-01,,Central Midfield
+Sample Player 330,Sample Club J,Sample League,FW,2006-03-15,3157,3,1,32672010,2026-06-01,,Centre-Forward
+Sample Player 331,Sample Club K,Sample League,MF,1998-03-15,1520,0,1,6504937,2026-06-01,,Defensive Midfield
+Sample Player 332,Sample Club L,Sample League,MF,2004-03-15,1094,0,2,16440544,2026-06-01,,Central Midfield
+Sample Player 333,Sample Club M,Sample League,FW,1995-03-15,2183,3,0,10721831,2026-06-01,,Centre-Forward
+Sample Player 334,Sample Club N,Sample League,DF,2006-03-15,1113,0,1,9979389,2026-06-01,,Left-Back
+Sample Player 335,Sample Club O,Sample League,GK,1989-03-15,2505,2,0,3485485,2026-06-01,,Goalkeeper
+Sample Player 336,Sample Club P,Sample League,FW,2005-03-15,1631,1,1,17930655,2026-06-01,,Centre-Forward
+Sample Player 337,Sample Club Q,Sample League,DF,2004-03-15,906,1,0,14978949,2026-06-01,,Centre-Back
+Sample Player 338,Sample Club R,Sample League,MF,1990-03-15,3019,4,1,8540098,2026-06-01,,Central Midfield
+Sample Player 339,Sample Club S,Sample League,FW,2004-03-15,1604,0,1,29244834,2026-06-01,,Left Winger
+Sample Player 340,Sample Club T,Sample League,DF,1994-03-15,2957,3,0,30169936,2026-06-01,,Centre-Back
+Sample Player 341,Sample Club A,Sample League,DF,1997-03-15,1723,0,2,6053736,2026-06-01,,Centre-Back
+Sample Player 342,Sample Club B,Sample League,FW,1989-03-15,2009,2,0,2784586,2026-06-01,,Centre-Forward
+Sample Player 343,Sample Club C,Sample League,DF,1996-03-15,1546,0,0,6402313,2026-06-01,,Centre-Back
+Sample Player 344,Sample Club D,Sample League,MF,1998-03-15,1716,5,0,14061921,2026-06-01,,Central Midfield
+Sample Player 345,Sample Club E,Sample League,MF,1998-03-15,873,0,1,16375160,2026-06-01,,Left Midfield
+Sample Player 346,Sample Club F,Sample League,FW,1994-03-15,3301,1,0,25403160,2026-06-01,,Left Winger
+Sample Player 347,Sample Club G,Sample League,MF,1997-03-15,457,0,0,42083777,2026-06-01,,Attacking Midfield
+Sample Player 348,Sample Club H,Sample League,MF,2004-03-15,2202,1,0,30444939,2026-06-01,,Central Midfield
+Sample Player 349,Sample Club I,Sample League,DF,2002-03-15,1826,0,0,23320576,2026-06-01,,Right-Back
+Sample Player 350,Sample Club J,Sample League,DF,1995-03-15,1686,0,0,10410565,2026-06-01,,Centre-Back
+Sample Player 351,Sample Club K,Sample League,DF,2005-03-15,384,0,0,7562693,2026-06-01,,Right Midfield
+Sample Player 352,Sample Club L,Sample League,DF,1996-03-15,1902,1,0,9896028,2026-06-01,,Centre-Back
+Sample Player 353,Sample Club M,Sample League,FW,1989-03-15,670,0,1,5023443,2026-06-01,,Right Winger
+Sample Player 354,Sample Club N,Sample League,DF,1999-03-15,351,1,0,9529279,2026-06-01,,Centre-Back
+Sample Player 355,Sample Club O,Sample League,FW,1998-03-15,1086,0,0,7248327,2026-06-01,,Centre-Forward
+Sample Player 356,Sample Club P,Sample League,FW,1989-03-15,3122,2,1,15106774,2026-06-01,,Second Striker
+Sample Player 357,Sample Club Q,Sample League,DF,1999-03-15,1260,0,0,33319066,2026-06-01,,Centre-Back
+Sample Player 358,Sample Club R,Sample League,MF,1994-03-15,2502,4,0,38358486,2026-06-01,,Attacking Midfield
+Sample Player 359,Sample Club S,Sample League,DF,1994-03-15,1106,0,1,8310138,2026-06-01,,Centre-Back
+Sample Player 360,Sample Club T,Sample League,DF,2006-03-15,2336,0,3,14369490,2026-06-01,,Right-Back
+Sample Player 361,Sample Club A,Sample League,MF,2005-03-15,2911,0,1,24889823,2026-06-01,,Attacking Midfield
+Sample Player 362,Sample Club B,Sample League,MF,1991-03-15,3202,3,2,11472366,2026-06-01,,Attacking Midfield
+Sample Player 363,Sample Club C,Sample League,DF,2005-03-15,800,0,1,11490928,2026-06-01,,Centre-Back
+Sample Player 364,Sample Club D,Sample League,GK,1989-03-15,528,0,0,1068955,2026-06-01,,Goalkeeper
+Sample Player 365,Sample Club E,Sample League,DF,2005-03-15,355,0,0,4099890,2026-06-01,,Left-Back
+Sample Player 366,Sample Club F,Sample League,DF,2001-03-15,2250,0,0,12134296,2026-06-01,,Left-Back
+Sample Player 367,Sample Club G,Sample League,FW,2005-03-15,2904,3,1,27970564,2026-06-01,,Centre-Forward
+Sample Player 368,Sample Club H,Sample League,DF,1994-03-15,1525,2,0,9056610,2026-06-01,,Right-Back
+Sample Player 369,Sample Club I,Sample League,MF,2007-03-15,2975,1,0,11183662,2026-06-01,,Defensive Midfield
+Sample Player 370,Sample Club J,Sample League,MF,2006-03-15,607,0,0,12401475,2026-06-01,,Attacking Midfield
+Sample Player 371,Sample Club K,Sample League,DF,2005-03-15,3148,2,0,11073055,2026-06-01,,Right-Back
+Sample Player 372,Sample Club L,Sample League,FW,1997-03-15,1896,1,0,30483545,2026-06-01,,Left Winger
+Sample Player 373,Sample Club M,Sample League,DF,2002-03-15,2017,0,1,9591901,2026-06-01,,Centre-Back
+Sample Player 374,Sample Club N,Sample League,DF,2007-03-15,1492,0,1,6634725,2026-06-01,,Right-Back
+Sample Player 375,Sample Club O,Sample League,MF,2004-03-15,1948,0,0,30513038,2026-06-01,,Defensive Midfield
+Sample Player 376,Sample Club P,Sample League,FW,2001-03-15,1108,0,0,24767167,2026-06-01,,Second Striker
+Sample Player 377,Sample Club Q,Sample League,DF,2005-03-15,2500,0,1,22321010,2026-06-01,,Right-Back
+Sample Player 378,Sample Club R,Sample League,FW,2003-03-15,3336,1,2,14928116,2026-06-01,,Centre-Forward
+Sample Player 379,Sample Club S,Sample League,GK,1998-03-15,1540,0,0,19688606,2026-06-01,,Goalkeeper
+Sample Player 380,Sample Club T,Sample League,FW,1995-03-15,1480,2,0,37421288,2026-06-01,,Right Winger
+Sample Player 381,Sample Club A,Sample League,DF,1991-03-15,2231,0,0,6247174,2026-06-01,,Centre-Back
+Sample Player 382,Sample Club B,Sample League,MF,1992-03-15,1148,0,1,16610999,2026-06-01,,Defensive Midfield
+Sample Player 383,Sample Club C,Sample League,DF,1996-03-15,2814,0,2,23632887,2026-06-01,,Left-Back
+Sample Player 384,Sample Club D,Sample League,DF,2005-03-15,532,0,0,8381591,2026-06-01,,Right-Back
+Sample Player 385,Sample Club E,Sample League,FW,2002-03-15,459,0,0,5263877,2026-06-01,,Centre-Forward
+Sample Player 386,Sample Club F,Sample League,MF,2000-03-15,1430,1,1,14232601,2026-06-01,,Central Midfield
+Sample Player 387,Sample Club G,Sample League,MF,1994-03-15,743,0,0,8905203,2026-06-01,,Central Midfield
+Sample Player 388,Sample Club H,Sample League,DF,2006-03-15,931,0,2,12886597,2026-06-01,,Right-Back
+Sample Player 389,Sample Club I,Sample League,MF,2004-03-15,2163,1,0,14467766,2026-06-01,,Central Midfield
+Sample Player 390,Sample Club J,Sample League,DF,1997-03-15,2013,0,1,20485006,2026-06-01,,Right-Back
+Sample Player 391,Sample Club K,Sample League,MF,2001-03-15,1579,1,0,20391868,2026-06-01,,Central Midfield
+Sample Player 392,Sample Club L,Sample League,DF,1989-03-15,1963,0,2,946985,2026-06-01,,Centre-Back
+Sample Player 393,Sample Club M,Sample League,MF,2001-03-15,2586,1,2,35974845,2026-06-01,,Attacking Midfield
+Sample Player 394,Sample Club N,Sample League,MF,1999-03-15,2516,2,2,13213915,2026-06-01,,Defensive Midfield
+Sample Player 395,Sample Club O,Sample League,DF,1995-03-15,576,1,0,7200226,2026-06-01,,Centre-Back
+Sample Player 396,Sample Club P,Sample League,DF,1995-03-15,3137,0,0,19607201,2026-06-01,,Centre-Back
+Sample Player 397,Sample Club Q,Sample League,MF,2005-03-15,645,0,0,26941420,2026-06-01,,Central Midfield
+Sample Player 398,Sample Club R,Sample League,MF,2004-03-15,331,0,0,20474497,2026-06-01,,Central Midfield
+Sample Player 399,Sample Club S,Sample League,FW,2002-03-15,2823,3,1,38701211,2026-06-01,,Left Winger
+Sample Player 400,Sample Club T,Sample League,FW,2000-03-15,2107,0,1,19159242,2026-06-01,,Centre-Forward
+Sample Player 401,Sample Club A,Sample League,DF,2000-03-15,2277,1,0,24987940,2026-06-01,,Right Midfield
+Sample Player 402,Sample Club B,Sample League,DF,1996-03-15,1624,0,0,22199211,2026-06-01,,Right Midfield
+Sample Player 403,Sample Club C,Sample League,MF,1991-03-15,2475,1,0,4390589,2026-06-01,,Central Midfield
+Sample Player 404,Sample Club D,Sample League,DF,2005-03-15,2731,0,0,13831381,2026-06-01,,Centre-Back
+Sample Player 405,Sample Club E,Sample League,DF,2006-03-15,2527,0,0,13530221,2026-06-01,,Right-Back
+Sample Player 406,Sample Club F,Sample League,MF,1998-03-15,3369,4,0,24649357,2026-06-01,,Attacking Midfield
+Sample Player 407,Sample Club G,Sample League,FW,2002-03-15,1179,1,0,18246532,2026-06-01,,Centre-Forward
+Sample Player 408,Sample Club H,Sample League,DF,1996-03-15,2509,2,2,20723484,2026-06-01,,Centre-Back
+Sample Player 409,Sample Club I,Sample League,MF,1994-03-15,633,1,0,7205696,2026-06-01,,Central Midfield
+Sample Player 410,Sample Club J,Sample League,FW,1995-03-15,1615,2,0,11497744,2026-06-01,,Centre-Forward
+Sample Player 411,Sample Club K,Sample League,MF,1992-03-15,1802,0,2,12313516,2026-06-01,,Attacking Midfield
+Sample Player 412,Sample Club L,Sample League,DF,2004-03-15,318,0,0,8787001,2026-06-01,,Right-Back
+Sample Player 413,Sample Club M,Sample League,DF,2002-03-15,2488,0,1,14809672,2026-06-01,,Left-Back
+Sample Player 414,Sample Club N,Sample League,DF,2007-03-15,2139,0,0,10746369,2026-06-01,,Centre-Back
+Sample Player 415,Sample Club O,Sample League,DF,2004-03-15,2254,0,0,8693279,2026-06-01,,Centre-Back
+Sample Player 416,Sample Club P,Sample League,MF,1997-03-15,3357,3,0,28735413,2026-06-01,,Defensive Midfield
+Sample Player 417,Sample Club Q,Sample League,MF,1995-03-15,2067,2,0,10043868,2026-06-01,,Defensive Midfield
+Sample Player 418,Sample Club R,Sample League,GK,1990-03-15,2291,0,0,4277984,2026-06-01,,Goalkeeper
+Sample Player 419,Sample Club S,Sample League,DF,1989-03-15,2188,1,1,3077395,2026-06-01,,Right-Back
+Sample Player 420,Sample Club T,Sample League,FW,1989-03-15,1496,1,0,4772508,2026-06-01,,Left Winger
+Sample Player 421,Sample Club A,Sample League,DF,2005-03-15,3048,0,0,18235670,2026-06-01,,Centre-Back
+Sample Player 422,Sample Club B,Sample League,DF,1997-03-15,2845,1,0,24461049,2026-06-01,,Right Midfield
+Sample Player 423,Sample Club C,Sample League,FW,2000-03-15,938,0,0,20697856,2026-06-01,,Left Winger
+Sample Player 424,Sample Club D,Sample League,MF,2007-03-15,471,0,0,9480276,2026-06-01,,Central Midfield
+Sample Player 425,Sample Club E,Sample League,DF,1998-03-15,1457,0,2,12760736,2026-06-01,,Right-Back
+Sample Player 426,Sample Club F,Sample League,DF,2001-03-15,1236,1,0,9404884,2026-06-01,,Centre-Back
+Sample Player 427,Sample Club G,Sample League,MF,1998-03-15,1133,0,0,22257732,2026-06-01,,Attacking Midfield
+Sample Player 428,Sample Club H,Sample League,FW,1997-03-15,2850,3,1,30742793,2026-06-01,,Centre-Forward
+Sample Player 429,Sample Club I,Sample League,FW,2007-03-15,2683,1,1,54291838,2026-06-01,,Left Winger
+Sample Player 430,Sample Club J,Sample League,FW,2003-03-15,954,1,0,14552581,2026-06-01,,Centre-Forward
+Sample Player 431,Sample Club K,Sample League,DF,1997-03-15,1035,0,1,9188752,2026-06-01,,Centre-Back
+Sample Player 432,Sample Club L,Sample League,MF,1990-03-15,2336,0,1,9988972,2026-06-01,,Attacking Midfield
+Sample Player 433,Sample Club M,Sample League,MF,1994-03-15,2642,3,1,16295500,2026-06-01,,Central Midfield
+Sample Player 434,Sample Club N,Sample League,MF,1995-03-15,1665,0,0,34481548,2026-06-01,,Central Midfield
+Sample Player 435,Sample Club O,Sample League,DF,2004-03-15,854,2,1,35268260,2026-06-01,,Right-Back
+Sample Player 436,Sample Club P,Sample League,FW,1992-03-15,924,1,0,10063389,2026-06-01,,Centre-Forward
+Sample Player 437,Sample Club Q,Sample League,DF,2006-03-15,1784,0,2,14113737,2026-06-01,,Centre-Back
+Sample Player 438,Sample Club R,Sample League,MF,2007-03-15,1541,1,1,11605510,2026-06-01,,Defensive Midfield
+Sample Player 439,Sample Club S,Sample League,MF,2001-03-15,2845,2,1,28457740,2026-06-01,,Defensive Midfield
+Sample Player 440,Sample Club T,Sample League,MF,1989-03-15,1294,2,1,3777537,2026-06-01,,Left Midfield
+Sample Player 441,Sample Club A,Sample League,DF,2000-03-15,2013,0,0,13091759,2026-06-01,,Right-Back
+Sample Player 442,Sample Club B,Sample League,GK,1991-03-15,2559,0,0,10905397,2026-06-01,,Goalkeeper
+Sample Player 443,Sample Club C,Sample League,DF,1997-03-15,597,0,0,5131342,2026-06-01,,Right-Back
+Sample Player 444,Sample Club D,Sample League,MF,1999-03-15,2645,3,0,40348033,2026-06-01,,Defensive Midfield
+Sample Player 445,Sample Club E,Sample League,FW,2004-03-15,651,0,0,38529326,2026-06-01,,Left Winger
+Sample Player 446,Sample Club F,Sample League,FW,1990-03-15,3140,3,1,5063211,2026-06-01,,Centre-Forward
+Sample Player 447,Sample Club G,Sample League,DF,1996-03-15,1331,0,1,8100860,2026-06-01,,Left-Back
+Sample Player 448,Sample Club H,Sample League,DF,1989-03-15,865,0,0,1545791,2026-06-01,,Left-Back
+Sample Player 449,Sample Club I,Sample League,MF,2004-03-15,2251,2,1,19735600,2026-06-01,,Central Midfield
+Sample Player 450,Sample Club J,Sample League,MF,2006-03-15,2884,4,2,29236051,2026-06-01,,Attacking Midfield
+Sample Player 451,Sample Club K,Sample League,MF,1994-03-15,3051,2,0,23946363,2026-06-01,,Attacking Midfield
+Sample Player 452,Sample Club L,Sample League,MF,1995-03-15,2977,2,2,23620431,2026-06-01,,Central Midfield
+Sample Player 453,Sample Club M,Sample League,FW,1997-03-15,306,0,0,12886940,2026-06-01,,Second Striker
+Sample Player 454,Sample Club N,Sample League,DF,2002-03-15,2809,0,0,12696562,2026-06-01,,Centre-Back
+Sample Player 455,Sample Club O,Sample League,MF,2003-03-15,2618,1,4,31684777,2026-06-01,,Central Midfield
+Sample Player 456,Sample Club P,Sample League,MF,1998-03-15,2434,3,0,34715879,2026-06-01,,Attacking Midfield
+Sample Player 457,Sample Club Q,Sample League,FW,2007-03-15,2525,0,0,13201438,2026-06-01,,Centre-Forward
+Sample Player 458,Sample Club R,Sample League,FW,1991-03-15,2251,0,0,7327550,2026-06-01,,Right Winger
+Sample Player 459,Sample Club S,Sample League,DF,2000-03-15,3129,0,1,36149957,2026-06-01,,Right-Back
+Sample Player 460,Sample Club T,Sample League,DF,1991-03-15,3077,1,0,2847294,2026-06-01,,Centre-Back
+Sample Player 461,Sample Club A,Sample League,MF,2003-03-15,1393,2,0,19202341,2026-06-01,,Central Midfield
+Sample Player 462,Sample Club B,Sample League,DF,1999-03-15,2151,1,0,14541442,2026-06-01,,Centre-Back
+Sample Player 463,Sample Club C,Sample League,MF,1995-03-15,689,0,0,28753347,2026-06-01,,Attacking Midfield
+Sample Player 464,Sample Club D,Sample League,MF,1999-03-15,917,1,0,9425377,2026-06-01,,Defensive Midfield
+Sample Player 465,Sample Club E,Sample League,DF,1996-03-15,2985,0,2,12186631,2026-06-01,,Centre-Back
+Sample Player 466,Sample Club F,Sample League,DF,2006-03-15,2930,0,1,15027875,2026-06-01,,Left-Back
+Sample Player 467,Sample Club G,Sample League,DF,1997-03-15,725,1,1,17812833,2026-06-01,,Centre-Back
+Sample Player 468,Sample Club H,Sample League,DF,1989-03-15,588,0,0,1516947,2026-06-01,,Right Midfield
+Sample Player 469,Sample Club I,Sample League,MF,1991-03-15,1880,0,0,4473300,2026-06-01,,Defensive Midfield
+Sample Player 470,Sample Club J,Sample League,MF,1991-03-15,1142,0,1,3619383,2026-06-01,,Central Midfield
+Sample Player 471,Sample Club K,Sample League,GK,1992-03-15,1545,0,0,6770634,2026-06-01,,Goalkeeper
+Sample Player 472,Sample Club L,Sample League,DF,2005-03-15,1148,0,0,14152790,2026-06-01,,Centre-Back
+Sample Player 473,Sample Club M,Sample League,DF,1996-03-15,2903,0,1,20850232,2026-06-01,,Centre-Back
+Sample Player 474,Sample Club N,Sample League,DF,1994-03-15,3239,0,0,9827601,2026-06-01,,Right-Back
+Sample Player 475,Sample Club O,Sample League,DF,2002-03-15,541,0,1,15708869,2026-06-01,,Centre-Back
+Sample Player 476,Sample Club P,Sample League,DF,2002-03-15,2347,2,1,27497030,2026-06-01,,Right Midfield
+Sample Player 477,Sample Club Q,Sample League,GK,2004-03-15,3383,1,0,16456732,2026-06-01,,Goalkeeper
+Sample Player 478,Sample Club R,Sample League,DF,1996-03-15,576,0,0,5504945,2026-06-01,,Centre-Back
+Sample Player 479,Sample Club S,Sample League,DF,1993-03-15,1980,0,0,15285709,2026-06-01,,Centre-Back
+Sample Player 480,Sample Club T,Sample League,DF,1998-03-15,2676,2,0,19996701,2026-06-01,,Centre-Back
